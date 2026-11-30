@@ -1,5 +1,5 @@
 {
-  "active": "der_duft_von_zimt_und_asche",
+  "active": "der_schatten_der_alten_standuhr",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -336,6 +336,18 @@
           "dir": "output/der_duft_von_zimt_und_asche/part_08",
           "summary": "Im großen Finale stellen sich Hannah und Johan gemeinsam der Gefahr. Martha greift im entscheidenden Moment ein, und am Ende finden die beiden in der Bäckerei endlich Frieden.",
           "caption": "Teil 8 - Das Finale von Der Duft von Zimt und Asche\n\n#drama #tictokdrama #geschichte #liebe #geheimnis #finale #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_schatten_der_alten_standuhr": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_schatten_der_alten_standuhr/part_01",
+          "summary": "Lena erbt die Werkstatt ihres verstorbenen Großvaters und versetzt sich durch das Aufziehen einer antiken Standuhr in ihre eigene Vergangenheit zurück. Dort trifft sie auf ihren jüngeren Bruder, bis plötzlich eine geheimnisvolle Stimme im Raum erklingt.",
+          "caption": "Ein Erbe voller Geheimnisse. Teil 1 🕰️💔 #TikTokDrama #Zeitreise #Familiengeheimnisse #Storytime\n\n#TikTokDrama #Zeitreise #Emotional #Standuhr #Familie #aigenerated",
           "published": {},
           "attempts": 0
         }

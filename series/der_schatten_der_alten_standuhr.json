@@ -1,0 +1,33 @@
+{
+  "title": "Der Schatten der alten Standuhr",
+  "premise": "Eine junge Frau erbt die verstaubte Uhrenmacherwerkstatt ihres estranged Grossvaters und entdeckt, dass das Aufziehen einer antiken Uhr sie in die genauen Augenblicke versetzt, in denen Familienkonflikte ihren Lauf nahmen – mit der Chance, die Worte zu finden, die damals nie gesagt wurden.",
+  "tone": "Melancholisch, bodenständig, emotional und tiefgründig",
+  "characters": [
+    {
+      "id": "lena",
+      "name": "Lena",
+      "gender": "f",
+      "height": 1.0,
+      "look": "28 years old, shoulder-length wavy brown hair tied back messily, wearing an oversized dark green knit sweater and faded jeans, wearing round wire-rimmed glasses"
+    },
+    {
+      "id": "heinrich",
+      "name": "Heinrich",
+      "gender": "m",
+      "height": 1.0,
+      "look": "72 years old, deep wrinkles around warm grey eyes, short grey stubble, wearing a worn-out brown leather workshop apron over a checked flannel shirt"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "gender": "child",
+      "height": 0.62,
+      "look": "8 years old, tousled blond hair, wearing a striped blue t-shirt with a small dirt stain on the chest and canvas sneakers"
+    }
+  ],
+  "locations": [
+    "a dusty, cluttered watchmaker workshop filled with ticking clocks of all sizes, warm golden desk lamp light, wooden workbench",
+    "a small, worn-out 1980s living room with a faded floral wallpaper, a brown velvet couch, and a standing grandfather clock ticking loudly",
+    "a rainy cobblestone alleyway in a small German town at dusk, illuminated by a single glowing streetlamp"
+  ]
+}
