@@ -1,5 +1,5 @@
 {
-  "active": "der_schatten_der_alten_standuhr",
+  "active": "das_gewicht_des_brotes",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -404,6 +404,18 @@
           "dir": "output/der_schatten_der_alten_standuhr/part_08",
           "summary": "Lena überwindet im finalen Zeitsprung ihre Schuldgefühle, versöhnt sich im Licht der Werkstatt mit ihrem Großvater Heinrich und ihrem Bruder Paul, und findet endlich inneren Frieden.",
           "caption": "Teil 8: Das große Finale – Findet Lena endlich ihren inneren Frieden?\n\n#drama #zeit #familie #finale #emotionen #fy #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "das_gewicht_des_brotes": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/das_gewicht_des_brotes/part_01",
+          "summary": "Mia übernimmt nach dem Tod ihres Vaters die familiäre Bäckerei und kämpft gegen den Bankrott. Bei der Suche nach Unterlagen im Hinterzimmer findet sie ein verstecktes Dokument, das ihr totgeglaubter Bruder Jonas betrifft.",
+          "caption": "Das Gewicht des Brotes (Teil 1) 🍞💔\n\n#drama #ruhrgebiet #geheimnis #bäckerei #storytime #aigenerated",
           "published": {},
           "attempts": 0
         }

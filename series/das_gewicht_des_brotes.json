@@ -1,0 +1,26 @@
+{
+  "title": "Das Gewicht des Brotes",
+  "premise": "Nach dem plötzlichen Tod des Vaters übernimmt die junge Mia die alte Handwerksbäckerei im Ruhrgebiet, kämpft gegen den Bankrott und findet in den alten Rezeptbüchern ein dunkles Familiengeheimnis über den Verlust ihres Bruders vor Jahren.",
+  "tone": "Bodenständig, melancholisch, emotional und geerdet.",
+  "characters": [
+    {
+      "id": "mia",
+      "name": "Mia",
+      "gender": "f",
+      "height": 1.0,
+      "look": "A 24-year-old woman with messy dark-brown hair tied in a loose bun, flour-dusted cheeks, warm brown eyes, wearing an oversized faded green woolen sweater and a dark blue apron."
+    },
+    {
+      "id": "johannes",
+      "name": "Johannes",
+      "gender": "m",
+      "height": 1.0,
+      "look": "A 58-year-old tired baker with silver-grey hair, deep wrinkles around his kind eyes, wearing a worn-out flannel shirt with rolled-up sleeves and suspenders."
+    }
+  ],
+  "locations": [
+    "a cozy traditional German bakery kitchen with a glowing brick oven, flour on wooden tables, and warm yellow lighting at dawn",
+    "a small cramped backroom office piled with old ledger books, a desk lamp casting long shadows, and faded wallpaper",
+    "a rainy cobblestone street in a Ruhrgebiet neighborhood with modest brick houses and wet pavement under streetlights"
+  ]
+}
