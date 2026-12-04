@@ -1,0 +1,26 @@
+{
+  "title": "Die letzte Melodie der Tasten",
+  "premise": "Eine junge Klavierlehrerin erbt das verstaubte Musikgeschäft ihres verstorbenen Vaters und findet in einem alten Klavier die unvollendeten Kompositionen ihrer eigenen Kindheit, die sie dazu bringen, sich ihrer verdrängten Vergangenheit und einer verpassten Versöhnung zu stellen.",
+  "tone": "melancholisch, berührend, hoffnungsvoll",
+  "characters": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "gender": "f",
+      "height": 1.0,
+      "look": "28 years old woman with messy brown hair tied in a loose bun, wearing a worn-out mustard yellow cardigan and a simple dark skirt, expressive sad eyes"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "gender": "m",
+      "height": 1.0,
+      "look": "32 years old man with short dark curly hair, wearing a dark green woolen coat and a silver watch, warm and understanding smile"
+    }
+  ],
+  "locations": [
+    "a dusty small piano shop filled with old wooden instruments and warm yellow fairy lights hanging from the ceiling",
+    "a cramped cozy apartment living room with a stack of old sheet music on a wooden floor and a steaming mug of tea",
+    "a quiet rainy cobblestone street in front of a small illuminated shop window at dusk"
+  ]
+}

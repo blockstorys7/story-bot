@@ -1,5 +1,5 @@
 {
-  "active": "das_gewicht_des_brotes",
+  "active": "die_letzte_melodie_der_tasten",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -472,6 +472,18 @@
           "dir": "output/das_gewicht_des_brotes/part_08",
           "summary": "Im großen Finale stellt sich heraus, dass Mias Vater seinen Tod vorgetäuscht hat, um die Familie vor Gläubigern zu schützen. Vereint stehen Mia, Jonas und ihr Vater zusammen in der Bäckerei, bereit für einen Neuanfang.",
           "caption": "Das Gewicht des Brotes - Finale (Teil 8/8)\n\n#dasmoment #familie #bäckerei #geheimnis #finale #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "die_letzte_melodie_der_tasten": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/die_letzte_melodie_der_tasten/part_01",
+          "summary": "Clara betritt das Musikgeschäft ihres verstorbenen Vaters, um es für immer zu schließen. An einem alten Flügel findet sie jedoch eine überraschende Notenblatt-Korrektur aus ihrer Kindheit.",
+          "caption": "Teil 1 | Ein verlassener Laden, ein vergessenes Lied und eine Handschrift, die alte Wunden aufreißt... 🎹💔\n\n#fyp #tiktokdrama #klavier #emotional #geschichte #musik #aigenerated",
           "published": {},
           "attempts": 0
         }
