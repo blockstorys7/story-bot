@@ -1,0 +1,33 @@
+{
+  "title": "Die Farben unserer Straße",
+  "premise": "Eine junge Handwerkerin renoviert nach dem Tod ihres Vaters das alte Farbengeschäft im Viertel und findet in alten Farbtöpfen versteckte Briefe, die das Leben der Nachbarschaft für immer verändern.",
+  "tone": "bodenständig, emotional, berührend",
+  "characters": [
+    {
+      "id": "hanna",
+      "name": "Hanna",
+      "gender": "f",
+      "height": 1.0,
+      "look": "26 years old, messy brown hair tied in a loose bun, wearing a paint-splattered denim jacket, mustard yellow hoodie, and canvas shoes."
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "gender": "m",
+      "height": 1.0,
+      "look": "30 years old, short dark blond hair, stubble beard, wearing a worn-out gray flannel shirt over a black t-shirt and dark jeans."
+    },
+    {
+      "id": "mila",
+      "name": "Mila",
+      "gender": "child",
+      "height": 0.62,
+      "look": "7 years old, curly red hair with two small braids, wearing a green oversized sweater and red sneakers, holding a wooden paintbrush."
+    }
+  ],
+  "locations": [
+    "a small worn-out paint shop cluttered with old wooden shelves, colorful paint cans, and dust particles floating in warm sunlight",
+    "a narrow cobblestone street in a German working-class neighborhood with historic brick houses and glowing streetlamps at dusk",
+    "a cozy, cluttered attic room with sloping wooden ceilings, a small skylight, and piles of old letters and vintage furniture"
+  ]
+}
