@@ -1,0 +1,34 @@
+{
+  "title": "Der Platz am Fenster",
+  "premise": "Als die 17-jährige Jule nach dem Tod ihrer Großmutter deren Wohnung ausräumt, findet sie hinter einer losen Fußleiste einen Stapel ungeöffneter Briefe. Sie stammen von ihrem Vater, der seit zehn Jahren keinen Kontakt zur Familie hat. Doch zwischen den Briefen steckt auch ein alter Schlüssel, der zu einem verschlossenen Fach im Bahnhof führt. Jule folgt den Spuren und erkennt, dass ihre Mutter damals nicht allein entschieden hat, den Vater aus ihrem Leben zu streichen. Mit jeder neuen Wahrheit wird klarer, dass die Familie aus Angst vor einem Geheimnis zerbrochen ist – und dass Jule noch eine Chance hat, die Wahrheit auszusprechen, bevor ihr Vater endgültig aus der Stadt verschwindet.",
+  "tone": "Bodenständiges, berührendes Familiengeheimnis mit stiller Spannung, gezeichneten Nahaufnahmen und starken Cliffhangern. Die Bildergeschichte erzählt von Verlust, verletztem Vertrauen und dem Mut, einander zuzuhören.",
+  "characters": [
+    {
+      "id": "jul",
+      "name": "Jule",
+      "gender": "f",
+      "height": 1.68,
+      "look": "A 17-year-old German girl with a slim build, pale skin, shoulder-length dark brown hair with uneven bangs, and tired hazel eyes. She wears a mustard-yellow rain jacket over a faded gray hoodie, dark blue jeans, and scuffed white sneakers; she carries a small canvas shoulder bag."
+    },
+    {
+      "id": "mara",
+      "name": "Mara",
+      "gender": "f",
+      "height": 1.65,
+      "look": "A 42-year-old German woman with a sturdy build, fair skin, short auburn hair tucked behind one ear, and faint lines beneath her green eyes. She wears a burgundy knit cardigan over a cream blouse, charcoal trousers, and practical black shoes, with a silver ring on her right hand."
+    },
+    {
+      "id": "timo",
+      "name": "Timo",
+      "gender": "m",
+      "height": 1.81,
+      "look": "A 45-year-old German man with a lean build, lightly weathered fair skin, short salt-and-pepper hair, and a neatly trimmed beard. He wears a faded navy work jacket over a checked shirt, dark work trousers, and worn brown boots; a small old scar crosses his left eyebrow."
+    }
+  ],
+  "locations": [
+    "A modest old apartment living room with faded floral wallpaper, a narrow writing desk, a green armchair, and a tall window overlooking a rainy courtyard.",
+    "A quiet suburban train station with a dim platform, a row of dented metal lockers, a flickering timetable display, and wet paving stones at dusk.",
+    "A small neighborhood bakery with steamed-up windows, a wooden counter, paper-wrapped loaves, and warm amber lights before opening.",
+    "A narrow riverside footpath beneath a concrete bridge, with winter reeds, a low stone wall, and gray water moving slowly under the evening sky."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "active": "die_farben_unserer_strasse",
+  "active": "der_platz_am_fenster",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -608,6 +608,18 @@
           "dir": "output/die_farben_unserer_strasse/part_08",
           "summary": "Im großen Finale von Teil 8 klärt sich das Geheimnis um die Eindringlinge auf. Hanna findet den letzten Brief ihres Vaters, schließt Frieden mit der Vergangenheit und lässt das Viertel gemeinsam mit Leo und Mila in neuem Glanz erstrahlen.",
           "caption": "Teil 8 - Finale: Die Farben unserer Straße. Danke für euren Support!\n\n#diefarbenunsererstraße #tiktokdrama #finale #emotionen #geschichte #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_platz_am_fenster": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_platz_am_fenster/part_01",
+          "summary": "Jule findet beim Ausräumen von Omas Wohnung einen Stapel ungeöffneter Briefe ihres verschollenen Vaters und einen alten Bahnhofsschlüssel. Als ihre Mutter den Raum betritt, wird es gefährlich.",
+          "caption": "Teil 1 | Was hat Oma all die Jahre verschwiegen? 💔 #derplatzamfenster #tiktokschnulze #familiengeheimnis #drama\n\n#derplatzamfenster #tiktokschnulze #familiengeheimnis #drama #foryou #aigenerated",
           "published": {},
           "attempts": 0
         }
