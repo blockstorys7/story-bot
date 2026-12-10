@@ -1,5 +1,5 @@
 {
-  "active": "der_platz_am_fenster",
+  "active": "der_boden_unter_den_fingern",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -676,6 +676,18 @@
           "dir": "output/der_platz_am_fenster/part_08",
           "summary": "Jule hält ihren Vater vom Weggehen ab und konfrontiert ihre verzweifelte Mutter. Nach zehn Jahren des Schweigens wagt die Familie einen vorsichtigen Neuanfang.",
           "caption": "Teil 8 von 8: Das Finale von 'Der Platz am Fenster'. Kann die Familie nach zehn Jahren Versteckspiel wieder zueinander finden?\n\n#DerPlatzAmFenster #Familiengeheimnis #TikTokDrama #Finale #Wahrheit #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_boden_unter_den_fingern": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_boden_unter_den_fingern/part_01",
+          "summary": "Mira findet auf dem verbotenen Dachboden ein altes Radio, das geheimnisvolle, unveröffentlichte Liebesbriefe ihres Grossvaters abspielt, wird jedoch plötzlich von Schritten überrascht.",
+          "caption": "Teil 1 | Ein verstaubtes Radio auf dem Dachboden spricht plötzlich mit der Stimme von Opas Vergangenheit...\n\n#drama #geheimnis #emotional #familie #foryou #aigenerated",
           "published": {},
           "attempts": 0
         }

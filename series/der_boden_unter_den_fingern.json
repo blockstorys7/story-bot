@@ -1,0 +1,33 @@
+{
+  "title": "Der Boden unter den Fingern",
+  "premise": "Ein junges Mädchen findet auf dem Dachboden ein altes Radio, das die unveröffentlichten Liebesbriefe ihrer verstorbenen Eltern als akustische Geisterstimmen abspielt – und so ein jahrzehntelanges, schmerzhaftes Missverständnis zwischen den verbliebenen Familienmitgliedern aufdeckt.",
+  "tone": "emotional, bodenständig, warmherzig, melancholisch",
+  "characters": [
+    {
+      "id": "mira",
+      "name": "Mira",
+      "gender": "child",
+      "height": 0.62,
+      "look": "11-year-old girl with messy brown bob hair, wearing an oversized green knit sweater, round glasses, and faded blue jeans"
+    },
+    {
+      "id": "johann",
+      "name": "Johann",
+      "gender": "m",
+      "height": 1.0,
+      "look": "68-year-old grandfather with deep wrinkles, short grey hair, wearing a worn-out brown cardigan over a checked flannel shirt"
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah",
+      "gender": "f",
+      "height": 1.0,
+      "look": "42-year-old mother with tied-back dark blonde hair, tired eyes, wearing a simple dark blue apron over a grey woolen dress"
+    }
+  ],
+  "locations": [
+    "a dusty attic filled with old cardboard boxes, warm dusty sunlight beaming through a small round window",
+    "a cluttered old-fashioned german kitchen with a wooden table, a steaming kettle and floral curtains",
+    "a quiet cobblestone backyard in a small town with a weathered wooden bench under an old apple tree"
+  ]
+}
