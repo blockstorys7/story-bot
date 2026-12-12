@@ -1,0 +1,33 @@
+{
+  "title": "Der goldene Faden",
+  "premise": "Eine junge Schneiderin erbt das alte, verlassene Nähzimmer ihrer verstorbenen Großmutter und findet dort unvollendete Kleidungsstücke, die beim Berühren magisch die emotionalen Erinnerungen der ursprünglichen Besitzer freigeben – und so lange gehütete Familiengeheimnisse ans Licht bringen.",
+  "tone": "Warm, emotional, berührend, nostalgisch und geheimnisvoll",
+  "characters": [
+    {
+      "id": "mila",
+      "name": "Mila",
+      "gender": "f",
+      "height": 1.0,
+      "look": "24 years old, warm amber-brown eyes, messy dark brown hair tied in a loose bun with a yellow ribbon, wearing an oversized emerald green knit sweater and a worn denim apron covered in colorful threads."
+    },
+    {
+      "id": "clara",
+      "name": "Clara",
+      "gender": "f",
+      "height": 1.0,
+      "look": "72 years old (in flashbacks), silver-grey soft curly hair, kind wrinkles around bright blue eyes, wearing a vintage floral dress with a white lace collar and a silver thimble on her thumb."
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "gender": "m",
+      "height": 1.0,
+      "look": "27 years old, tired green eyes, short messy sandy blonde hair, wearing a dark grey vintage wool coat over a simple black hoodie, holding an old leather-bound notebook."
+    }
+  ],
+  "locations": [
+    "a dusty old attic tailoring workshop filled with scattered colorful fabric rolls, vintage sewing machines, and warm yellow string lights hanging from wooden beams",
+    "a small cozy wooden balcony overlooking a quiet German alleyway at dusk, with potted red geraniums and a steaming ceramic mug",
+    "a narrow vintage fabric store stacked floor-to-ceiling with colorful textiles, old wooden buttons in glass jars, and a ticking antique wall clock"
+  ]
+}
