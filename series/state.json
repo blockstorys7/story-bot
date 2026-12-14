@@ -1,5 +1,5 @@
 {
-  "active": "der_goldene_faden",
+  "active": "der_klang_von_scherben",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -812,6 +812,18 @@
           "dir": "output/der_goldene_faden/part_08",
           "summary": "Im großen Finale von 'Der goldene Faden' offenbart sich die Verbindung zwischen Mila und Jonas. Claras unvollendete Geschichte findet ihren heilsamen Abschluss.",
           "caption": "Der goldene Faden – Teil 8 (Finale)\n\n#dergoldenefaden #tiktokserie #finale #geheimnis #emotional #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_klang_von_scherben": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_klang_von_scherben/part_01",
+          "summary": "Jonas und Tim räumen die Werkstatt ihres verstorbenen Vaters aus und geraten sofort aneinander. Unter den Dielen entdecken sie eine mysteriöse Metallbox, vor der Tim panisch warnt.",
+          "caption": "Der Klang von Scherben - Teil 1 💔 Was versteckt der Vater vor den Brüdern?\n\n#drama #geschwister #geheimnis #emotional #fyp #aigenerated",
           "published": {},
           "attempts": 0
         }

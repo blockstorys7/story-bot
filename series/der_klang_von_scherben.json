@@ -1,0 +1,34 @@
+{
+  "title": "Der Klang von Scherben",
+  "premise": "Zwei verfeindete Brüder müssen nach dem Tod ihres Vaters dessen alte, heruntergekommene Autowerkstatt räumen und stoßen auf ein vergessenes Tonband, das ihre gesamte Kindheit in ein neues Licht rückt.",
+  "tone": "emotional, bodenständig, melancholisch, spannend",
+  "characters": [
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "gender": "m",
+      "height": 1.0,
+      "look": "A 32-year-old man with tired brown eyes, messy dark blonde hair, wearing a worn-out gray hoodie and grease-stained jeans."
+    },
+    {
+      "id": "tim",
+      "name": "Tim",
+      "gender": "m",
+      "height": 1.0,
+      "look": "A 28-year-old man with sharp features, short black hair, wearing a clean dark jacket over a simple white t-shirt and silver watch."
+    },
+    {
+      "id": "marie",
+      "name": "Marie",
+      "gender": "f",
+      "height": 1.0,
+      "look": "A 30-year-old woman with warm hazel eyes, long tied-back red hair, wearing a green woolen cardigan and practical work trousers."
+    }
+  ],
+  "locations": [
+    "a dusty old car repair garage filled with old tires, rusty tools, and warm yellow pendant lights hanging from the ceiling",
+    "a cramped, nostalgic kitchen with faded floral wallpaper, a small wooden table, and steaming cups of coffee",
+    "a quiet rainy backyard behind the workshop with puddles reflecting the dim streetlights at dusk",
+    "an empty attic room cluttered with cardboard boxes and old cassette tapes under a sloping wooden roof"
+  ]
+}
