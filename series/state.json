@@ -886,7 +886,16 @@
       ]
     },
     "die_scherben_unseres_gartens": {
-      "parts": []
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/die_scherben_unseres_gartens/part_01",
+          "summary": "Hannah kehrt kurz vor dem Abriss in den alten Schrebergarten ihrer verstorbenen Mutter zurück und trifft auf ihren entfremdeten Vater Martin. Ihr kleiner Halbbruder Leo findet eine vergrabene Blechdose mit dem Tagebuch der Mutter. Als ein Babyfoto herausfällt, offenbart Martin ein schockierendes Geheimnis: Hannah hatte eine Zwillingsschwester.",
+          "caption": "Teil 1 | Sie wollten den Garten abreißen... aber die Vergangenheit lässt sich nicht begraben. 🥀💔\n\n#drama #familiengeheimnis #geschichte #animiert #schrebergarten #schmerz #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
     }
   }
 }
