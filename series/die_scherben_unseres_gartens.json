@@ -1,0 +1,34 @@
+{
+  "title": "Die Scherben unseres Gartens",
+  "premise": "Eine gezeichnete TikTok-Drama-Serie in 8 Teilen über einen alten Schrebergarten, der abgerissen werden soll. Eine junge Frau und ihr entfremdeter Vater müssen durch handgeschriebene Tagebucheinträge ihrer verstorbenen Mutter und vergessene Pflanzen ein jahrzehntelanges Familiengeheimnis lüften, bevor die Bagger rollen.",
+  "tone": "Bodenständig, melancholisch, berührend und voller emotionaler TikTok-Cliffhanger",
+  "characters": [
+    {
+      "id": "hannah",
+      "name": "Hannah",
+      "gender": "f",
+      "height": 1.0,
+      "look": "24 years old woman with messy shoulder-length dark brown hair tied in a loose bun, wearing an oversized beige knit sweater, faded blue jeans, and silver earrings, looking emotional with big expressive brown eyes"
+    },
+    {
+      "id": "martin",
+      "name": "Martin",
+      "gender": "m",
+      "height": 1.0,
+      "look": "56 years old man with short graying hair, tired wrinkles around his eyes, wearing a dark green worn-out work jacket over a plaid shirt, holding an old wooden gardening tool"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "gender": "child",
+      "height": 0.62,
+      "look": "7 years old boy with curly blonde hair, wearing a striped yellow t-shirt and red sneakers, holding a small dusty glass jar full of fireflies"
+    }
+  ],
+  "locations": [
+    "a small overgrown allotment garden with a weathered wooden shed, colorful wild flowers, and a rusty metal gate during golden hour",
+    "a cramped rustic interior of an old garden shed filled with shelves of clay pots, dusty photo albums, and warm hanging fairy lights",
+    "a small suburban kitchen with dark wooden cabinets, a steaming kettle on the stove, and rain streaks running down the window glass at dusk",
+    "an empty concrete parking lot surrounded by construction fences under a dramatic cloudy grey sky at sunset"
+  ]
+}

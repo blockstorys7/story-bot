@@ -1,5 +1,5 @@
 {
-  "active": "der_klang_von_scherben",
+  "active": "die_scherben_unseres_gartens",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -884,6 +884,9 @@
           "attempts": 0
         }
       ]
+    },
+    "die_scherben_unseres_gartens": {
+      "parts": []
     }
   }
 }
