@@ -1,0 +1,26 @@
+{
+  "title": "Der Riss in der Wand",
+  "premise": "Eine junge Handwerkerin renoviert das alte Haus ihrer verstorbenen Großmutter und findet hinter einer Tapete eine handgeschriebene Wandnotiz aus dem Jahr 1989 – verfasst von ihrer Mutter als Teenager. Während sie die Schichten freilegt, versteht sie plötzlich die tiefen Gründe für den lebenslangen Streit zwischen ihrer Mutter und der Großmutter.",
+  "tone": "Bodenständig, melancholisch, berührend und geheimnisvoll",
+  "characters": [
+    {
+      "id": "hannah",
+      "name": "Hannah",
+      "gender": "f",
+      "height": 1.0,
+      "look": "A 26-year-old woman with messy brown hair tied in a loose bun, wearing a dust-covered gray oversized hoodie, faded blue jeans, and work gloves smeared with white wall paint."
+    },
+    {
+      "id": "martha",
+      "name": "Martha",
+      "gender": "f",
+      "height": 0.62,
+      "look": "A 14-year-old girl from the 1980s with shoulder-length dark blonde wavy hair, wearing a knitted red sweater and a corduroy skirt, looking down with a sad expression."
+    }
+  ],
+  "locations": [
+    "a dusty, rundown living room with peeling floral wallpaper, scattered cardboard boxes, and afternoon sunbeams piercing through dirty windows",
+    "a narrow hallway with old wooden floorboards, a flickering ceiling lamp, and a large crack in the plastered wall revealing hidden paper scraps",
+    "a small overgrown backyard with an old wooden bench, tall wild grass, and an ancient apple tree under a moody overcast sky"
+  ]
+}

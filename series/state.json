@@ -1,5 +1,5 @@
 {
-  "active": "die_scherben_unseres_gartens",
+  "active": "der_riss_in_der_wand",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -948,6 +948,18 @@
           "dir": "output/die_scherben_unseres_gartens/part_08",
           "summary": "Im großen Finale stellt sich heraus, dass nicht die verstorbene Mutter, sondern die Großmutter im Keller lebte. Hannah, Mara und Martin finden endlich zur Wahrheit, und der Garten bleibt in ihren Herzen unvergessen.",
           "caption": "Teil 8: Das Finale der Scherben unseres Gartens. Ein Geheimnis bricht auf.\n\n#dramaserie #gartengeheimnis #geschwister #finale #tiktokdrama #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_riss_in_der_wand": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_riss_in_der_wand/part_01",
+          "summary": "Hannah renoviert das Haus ihrer verstorbenen Großmutter und reißt alte Blümchentapeten ab. Dabei entdeckt sie eine handgeschriebene Nachricht ihrer Mutter aus dem Jahr 1989, die eine völlig neue Perspektive auf den Streit mit der Großmutter eröffnet.",
+          "caption": "Teil 1 | Hinter Omas Tapete verbirgt sich ein dunkles Geheimnis aus dem Jahr 1989... 🏠💔 #derrissinwand #drama #geheimnis #familie\n\n#derrissinwand #drama #geheimnis #familie #storytime #aigenerated",
           "published": {},
           "attempts": 0
         }
