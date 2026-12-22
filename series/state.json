@@ -1,5 +1,5 @@
 {
-  "active": "der_riss_in_der_wand",
+  "active": "der_preis_des_letzten_steckens",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -1016,6 +1016,18 @@
           "dir": "output/der_riss_in_der_wand/part_08",
           "summary": "Hannah trifft im verbotenen Dachboden auf ihre Mutter. Sie erhalten durch den letzten Brief der Großmutter endlich die Chance auf Versöhnung.",
           "caption": "Der Riss in der Wand – Teil 8 (Finale)\n\n#drama #animation #familie #geheimnis #finale #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_preis_des_letzten_steckens": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_preis_des_letzten_steckens/part_01",
+          "summary": "Der verzweifelte Schuster Jakob steht vor dem Ruin, als die alte Meisterin Greta ihm einen mysteriösen Hammer überreicht, der den wahren Wert von Dingen zeigen soll.",
+          "caption": "Der Preis des letzten Steckens – Teil 1 🧵✨\n\n#dramaserie #schuster #magie #gefühle #storytime #aigenerated",
           "published": {},
           "attempts": 0
         }

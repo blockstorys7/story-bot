@@ -1,0 +1,33 @@
+{
+  "title": "Der Preis des letzten Steckens",
+  "premise": "Eine alte Schusterin gibt einem verzweifelten jungen Vater einen magischen Schuhmacherhammer, der die Erinnerungen der Menschen an den wahren Wert von Dingen zeigt – mit einem emotionalen Preis.",
+  "tone": "bodenständig, berührend, melancholisch, warmherzig",
+  "characters": [
+    {
+      "id": "jakob",
+      "name": "Jakob",
+      "gender": "m",
+      "height": 1.0,
+      "look": "a 38-year-old shoemaker with tired brown eyes, messy dark blonde hair, wearing a worn-out brown leather apron over a gray woolen sweater and dusty boots"
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "gender": "child",
+      "height": 0.62,
+      "look": "a 7-year-old girl with curly red hair, bright green eyes, wearing a yellow raincoat and red boots carrying a small wooden doll"
+    },
+    {
+      "id": "greta",
+      "name": "Greta",
+      "gender": "f",
+      "height": 1.0,
+      "look": "a 72-year-old wise master shoemaker with silver hair tied in a bun, warm wrinkles around her eyes, wearing a dark green cardigan and wire-rimmed glasses"
+    }
+  ],
+  "locations": [
+    "a cramped, dusty shoe repair workshop filled with scattered leather pieces and warm yellow pendant light",
+    "a rainy cobblestone alley in a German old town at dusk with glowing street lamps",
+    "a cozy living room with a worn-out floral sofa and a small steaming kettle on a wooden table"
+  ]
+}
