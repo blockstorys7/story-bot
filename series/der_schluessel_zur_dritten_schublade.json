@@ -1,0 +1,34 @@
+{
+  "title": "Der Schlüssel zur dritten Schublade",
+  "premise": "Eine junge Frau findet nach dem Tod ihres Vaters ein altes, handgefertigtes Notizbuch in einer verschlossenen Schublade, das die wahren, schmerzhaften Hintergründe seiner lebenslangen Kälte enthüllt und ihr die Chance auf Vergebung gibt.",
+  "tone": "bodenständig, emotional, berührend, tiefgründig",
+  "characters": [
+    {
+      "id": "hannah",
+      "name": "Hannah",
+      "gender": "f",
+      "height": 1.0,
+      "look": "young woman in her late 20s with messy dark brown hair tied in a loose bun, wearing an oversized green woolen sweater and silver earrings, looking thoughtful and sad"
+    },
+    {
+      "id": "heinrich",
+      "name": "Heinrich",
+      "gender": "m",
+      "height": 1.0,
+      "look": "older man in his late 60s with short gray hair, wearing a worn-out brown cardigan over a plaid shirt, with deep wrinkles around his tired eyes"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "gender": "m",
+      "height": 1.0,
+      "look": "young man in his early 30s with short blonde hair and a warm smile, wearing a simple black hoodie and a leather bracelet, supportive and kind"
+    }
+  ],
+  "locations": [
+    "a cluttered dusty attic filled with old wooden boxes, warm light coming from a small round window during sunset",
+    "a small worn-out suburban kitchen with a retro yellow table, a half-empty coffee mug, and floral wallpaper",
+    "a quiet rainy cemetery with wet gray gravestones and autumn leaves scattered on the dark soil",
+    "a cozy modern apartment living room with a gray velvet couch, a tall bookshelf, and soft fairy lights"
+  ]
+}

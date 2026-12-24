@@ -1,5 +1,5 @@
 {
-  "active": "der_preis_des_letzten_steckens",
+  "active": "der_schluessel_zur_dritten_schublade",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -1084,6 +1084,18 @@
           "dir": "output/der_preis_des_letzten_steckens/part_08",
           "summary": "Jakob verwandelt sich komplett in Leder, während Mia ihn umarmt. Durch die reine Liebe seiner Tochter bricht der Fluch in letzckter Sekunde, aber der wahre Preis bleibt für immer spürbar.",
           "caption": "Der Preis des letzten Steckens - Teil 8 (Finale)\n\n#TikTokDrama #Animation #Emotional #Vater #Finale #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_schluessel_zur_dritten_schublade": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_schluessel_zur_dritten_schublade/part_01",
+          "summary": "Hannah findet nach dem Tod ihres distanzierten Vaters den Schlüssel zu einer verschlossenen Schublade. Darin entdeckt sie ein altes Notizbuch, dessen erste Zeilen ihre Welt sofort erschüttern.",
+          "caption": "Teil 1 | Nach dem Tod ihres kalten Vaters findet Hannah ein geheimes Notizbuch. Was stand darin? #Drama #Vergebung #Geheimnis #Emotional\n\n#Drama #Vergebung #Geheimnis #Emotional #Storytime #aigenerated",
           "published": {},
           "attempts": 0
         }
