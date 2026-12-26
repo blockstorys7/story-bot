@@ -1,5 +1,5 @@
 {
-  "active": "der_schluessel_zur_dritten_schublade",
+  "active": "der_unsichtbare_fleck",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -1152,6 +1152,18 @@
           "dir": "output/der_schluessel_zur_dritten_schublade/part_08",
           "summary": "Hannah versteht im großen Finale, dass ihr Vater sich all die Jahre nur geopfert hat, um sie zu schützen. Unter Tränen gelingt ihr die schwere Vergebung und sie kann endlich inneren Frieden finden.",
           "caption": "Der Schlüssel zur dritten Schublade - Finale (Teil 8)\n\n#Drama #Familie #Vergebung #TikTokDrama #Emotional #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_unsichtbare_fleck": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_unsichtbare_fleck/part_01",
+          "summary": "Lena entdeckt in dem staubigen Dachboden, dass die Gemälde ihres verschwundenen Vaters verblassen, sobald in ihrem Zuhause gelogen wird. Der Prozess hat bereits begonnen und sie spürt, dass ein schmerzhaftes Familiengeheimnis bald ans Licht kommen wird.",
+          "caption": "Teil 1: Das erste Verschwinden\n\n#familiageheimnis #ölengemälde #cliffhanger #aigenerated",
           "published": {},
           "attempts": 0
         }

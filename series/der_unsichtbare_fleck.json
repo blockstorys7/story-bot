@@ -1,0 +1,25 @@
+{
+  "title": "Der unsichtbare Fleck",
+  "premise": "Eine junge Frau entdeckt, dass die alten Ölgemälde ihres verstorbenen Vaters auf magische Weise verblassen, wenn ihre Familie im echten Leben lügt, was sie zwingt, ein schmerzhaftes Geheimnis ans Licht zu bringen.",
+  "tone": "bodenständig, berührend, dramatisch",
+  "characters": [
+    {
+      "id": "lena",
+      "name": "Lena",
+      "gender": "f",
+      "height": 1.0,
+      "look": "24 years old woman with messy brown hair in a messy bun, wearing an oversized green knit sweater and faded denim jeans, looking worried"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "gender": "m",
+      "height": 1.0,
+      "look": "55 years old man with grey-streaked hair, wearing a worn-out brown painter apron over a checkered shirt, gentle tired eyes"
+    }
+  ],
+  "locations": [
+    "a dusty small attic filled with old canvases and a single warm skylight",
+    "a cramped suburban kitchen with yellow walls and a wooden dining table under a flickering lamp"
+  ]
+}
