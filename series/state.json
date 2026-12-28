@@ -1,5 +1,5 @@
 {
-  "active": "der_unsichtbare_fleck",
+  "active": "der_regen_der_uns_blieb",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -1220,6 +1220,18 @@
           "dir": "output/der_unsichtbare_fleck/part_08",
           "summary": "Im großen Finale bricht die letzte Lüge zusammen, als Pauls verschollene Frau auftaucht. Die Wahrheit bringt die Farben auf den Gemälden zurück und heilt die Familie.",
           "caption": "Teil 8 - Das große Finale von 'Der unsichtbare Fleck'! 🎨✨\n\n#drama #animation #storytime #geheimnis #familie #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "der_regen_der_uns_blieb": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/der_regen_der_uns_blieb/part_01",
+          "summary": "Nach dem plötzlichen Verschwinden der Mutter flüchten Leo und Mia in den alten Gartenschuppen. Dort finden sie einen verstaubten Koffer voller alter Audiokassetten mit Papas Handschrift.",
+          "caption": "Der Regen, der uns blieb - Teil 1 🌧️\n\n#dramaserie #animiertegeschichten #geheimnis #geschwister #fy #aigenerated",
           "published": {},
           "attempts": 0
         }

@@ -1,0 +1,33 @@
+{
+  "title": "Der Regen, der uns blieb",
+  "premise": "Eine gezeichnete TikTok-Drama-Serie über zwei Geschwister, die nach dem plötzlichen Auszug der Mutter im alten Gartenhaus ihres Vaters einen vergessenen Koffer mit Audiokassetten aus dessen Jugend finden. Jede Kassette birgt ein Geständnis, das die scheinbar heile Welt der Familie erschüttert und sie zwingt, ein lang gehütetes Geheimnis über Schuld und Vergebung zu lüften.",
+  "tone": "Melancholisch, bodenständig, emotional intensiv und hochinspiriert im Zeichenstil.",
+  "characters": [
+    {
+      "id": "leo",
+      "name": "Leo",
+      "gender": "m",
+      "height": 1.0,
+      "look": "19-year-old young man with messy dark brown hair, wearing an oversized green corduroy jacket and a faded grey hoodie, tired brown eyes with dark circles."
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "gender": "child",
+      "height": 0.62,
+      "look": "9-year-old girl with bright red curly hair tied in a loose ponytail, wearing a yellow raincoat over a blue striped sweater, holding a worn-out stuffed rabbit."
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "gender": "m",
+      "height": 1.0,
+      "look": "45-year-old tired father with short salt-and-pepper hair, stubble beard, wearing a worn-out blue mechanic jumpsuit with rolled-up sleeves."
+    }
+  ],
+  "locations": [
+    "a small rundown wooden garden shed filled with old boxes and dusty tools lit by a single hanging bulb",
+    "a narrow damp backyard in a German suburb under a heavy grey rainy sky",
+    "a cramped cozy kitchen with worn wooden cabinets and a steaming mug of tea on the table"
+  ]
+}
