@@ -1,0 +1,25 @@
+{
+  "title": "Das Gewicht der leeren Schale",
+  "premise": "Eine junge Frau erbt die traditionelle Porzellanmanufaktur ihres verstorbenen Vaters, findet jedoch im gebrannten Ton ein vergessenes Liebesgeständnis aus der Nachkriegszeit, das das Leben ihrer Großeltern in ein völlig neues Licht rückt.",
+  "tone": "bodenständig, melancholisch, berührend und geheimnisvoll",
+  "characters": [
+    {
+      "id": "lena",
+      "name": "Lena",
+      "gender": "f",
+      "height": 1.0,
+      "look": "a 26-year-old woman with messy dark-brown hair tied in a loose bun, wearing a dust-covered oversized grey wool sweater and clay-stained jeans, with warm, expressive hazel eyes"
+    },
+    {
+      "id": "johannes",
+      "name": "Johannes",
+      "gender": "m",
+      "height": 1.0,
+      "look": "an 82-year-old retired master potter with weathered wrinkles, short grey hair, wearing a worn-out brown cardigan over a plaid shirt, holding wire-rimmed glasses"
+    }
+  ],
+  "locations": [
+    "a dusty and old pottery workshop cluttered with unfinished ceramic bowls, clay dust on wooden tables, and warm afternoon light streaming through large dirty windows",
+    "a small, cozy rural kitchen with floral wallpaper, an old wooden dining table, and a steaming porcelain teapot in the evening light"
+  ]
+}

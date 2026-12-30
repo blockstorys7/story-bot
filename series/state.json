@@ -1,5 +1,5 @@
 {
-  "active": "der_regen_der_uns_blieb",
+  "active": "das_gewicht_der_leeren_schale",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -1288,6 +1288,18 @@
           "dir": "output/der_regen_der_uns_blieb/part_08",
           "summary": "Im großen Finale hören Leo und Mia die letzte Kassette ihrer Mutter. Die schmerzhafte Wahrheit führt zu einem emotionalen Durchbruch und einem Neuanfang für die zerrüttete Familie.",
           "caption": "Teil 8 - Das große Finale: Die Audiokassetten haben alles verändert. Kann die Familie vergeben? #DerRegenDerUnsBlieb #Finale #Drama #Geschwister\n\n#DerRegenDerUnsBlieb #Finale #Drama #Familie #Zeichnung #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "das_gewicht_der_leeren_schale": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/das_gewicht_der_leeren_schale/part_01",
+          "summary": "Lena beginnt die alte, staubige Werkstatt ihres verstorbenen Vaters aufzuräumen und will eigentlich sofort wieder gehen. Doch tief im Inneren eines alten Brennofens entdeckt sie eine versteckte Schale mit einer fremden Handschrift ihrer Großmutter.",
+          "caption": "Das Gewicht der leeren Schale – Teil 1. Was hat sie im Ofen gefunden? 🏺✨ #tiktokdrama #geschichten #geheimnis\n\n#tiktokdrama #geschichten #emotional #geheimnis #porzellan #aigenerated",
           "published": {},
           "attempts": 0
         }
