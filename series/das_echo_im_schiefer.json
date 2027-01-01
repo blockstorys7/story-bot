@@ -1,0 +1,26 @@
+{
+  "title": "Das Echo im Schiefer",
+  "premise": "Eine junge Frau erbt nach dem plötzlichen Tod ihres Vaters ein verlassenes Schieferbergwerk in den Bergen und stößt auf alte Audiokassetten, die das tragische Familiengeheimnis um einen verschollenen Bruder und eine verhängnisvolle Rettungsaktion vor 20 Jahren aufdecken.",
+  "tone": "melancholisch, bodenständig, emotional, spannend",
+  "characters": [
+    {
+      "id": "hannah",
+      "name": "Hannah",
+      "gender": "f",
+      "height": 1.0,
+      "look": "A young woman in her late 20s with messy dark brown hair tied in a loose bun, wearing a worn-out olive green canvas jacket, a gray knitted scarf, and dusty brown boots."
+    },
+    {
+      "id": "johannes",
+      "name": "Johannes",
+      "gender": "m",
+      "height": 1.0,
+      "look": "An elderly miner in his late 60s with deeply weathered skin, short gray hair, wearing a thick dark blue flannel shirt, a faded wool vest, and holding a small rusty pocket knife."
+    }
+  ],
+  "locations": [
+    "a damp and cold old mining office with peeling wallpaper, a wooden desk covered in dust, and a single flickering desk lamp at twilight",
+    "the dark entrance of an abandoned slate mine surrounded by wet gray rocks and old rusted metal rails leading into the blackness",
+    "a small cluttered workshop filled with wooden tools, old tape recorders, and yellowed paper notes scattered on a workbench"
+  ]
+}

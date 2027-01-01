@@ -1,5 +1,5 @@
 {
-  "active": "das_gewicht_der_leeren_schale",
+  "active": "das_echo_im_schiefer",
   "series": {
     "morgen_war_gestern": {
       "parts": [
@@ -1356,6 +1356,18 @@
           "dir": "output/das_gewicht_der_leeren_schale/part_08",
           "summary": "Im dramatischen Finale stellt sich Lena den Schatten der Vergangenheit und bricht das jahrelange Schweigen, um die Wahrheit ans Licht zu bringen.",
           "caption": "Das Gewicht der leeren Schale - Teil 8 (Finale)\n\n#drama #storytime #geheimnis #porzellan #finale #aigenerated",
+          "published": {},
+          "attempts": 0
+        }
+      ]
+    },
+    "das_echo_im_schiefer": {
+      "parts": [
+        {
+          "part": 1,
+          "dir": "output/das_echo_im_schiefer/part_01",
+          "summary": "Hannah findet im verlassenen Schieferbergwerk einen geheimnisvollen Brief ihres Vaters und wird plötzlich durch Geräusche im Dunkeln erschreckt.",
+          "caption": "Das Geheimnis beginnt. Teil 1. #DasEchoImSchiefer #Drama\n\n#drama #geheimnis #storytime #schiefer #aigenerated",
           "published": {},
           "attempts": 0
         }
